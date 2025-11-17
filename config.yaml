@@ -1,0 +1,18 @@
+batch_size: 16
+best_val_accuracy: 100.0
+
+model_name: WeaponDetector
+
+class_descriptions:
+  "0": No Arms (Safe)
+  "1": Gun Detected
+  "2": Knife Detected
+class_names:
+- no_arms
+- gun
+- knife
+epochs: 50
+img_size: 224
+learning_rate: 0.0001
+model: ResNet34
+num_classes: 3
